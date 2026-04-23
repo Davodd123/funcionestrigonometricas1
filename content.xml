@@ -1,0 +1,907 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>flux</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260422214302T0HEB4</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260422214302ETSJF1</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>3.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Funciones trigonométricas</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>Ángulos entre triángulos</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>David Antonio Pineda Rodríguez</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Una explicación acerca de las funciones trigonométricas en un triángulo</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>flux</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0-rc2</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1776915560540</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-moal84sg-g62j1k2qf</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Funciones trigonométricas</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Funciones trigonométricas</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Funciones trigonométricas</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Funciones trigonométricas</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moal84sg-g62j1k2qf</odePageId>
+      <odeBlockId>block-1776904647155-hrhwb6ybi</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moal84sg-g62j1k2qf</odePageId>
+          <odeBlockId>block-1776904647155-hrhwb6ybi</odeBlockId>
+          <odeIdeviceId>idevice-1776904647150-8xucd7ftc</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Documento A4 Horizontal Portada de Proyecto Historia Orgánico Papel Antiguo Marrón .png" width="1536" height="1086" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776904647150-8xucd7ftc","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Documento A4 Horizontal Portada de Proyecto Historia Orgánico Papel Antiguo Marrón .png\" width=\"1536\" height=\"1086\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-moal84sg-g62j1k2qf</odePageId>
+      <odeBlockId>block-1776874172662-ezkys7yws</odeBlockId>
+      <blockName>Comienzo de la trigonometría</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moal84sg-g62j1k2qf</odePageId>
+          <odeBlockId>block-1776874172662-ezkys7yws</odeBlockId>
+          <odeIdeviceId>idevice-1776874172660-abule3uwd</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Iniciamos con las funciones trigonométricas, el cual son razones que existen entre las longitudes de los lados de un triángulo rectángulo, donde existen sus ángulos <strong>seno, coseno y tangente, </strong>que veremos a lo largo de esta presentación.</p>
+<p style="text-align: center;"><img src="{{context_path}}/content/resources/20 sin título_20260422193107.png" width="418" height="418" alt="" /></p>
+<p>Esta rama de las matemáticas estudia la relación entre los ángulos y lados de cualquier triángulo, que desde hace más de 3,000 años los babilonios y egipcios fueron los primeros en usar los ángulos y razones trigonométricas para sus medidas de la agricultura, inclusive en la construcción de pirámides.</p>
+<p>Quien descubrió la trigonometría fue <strong>Hiparco de Nicea. </strong>Astrónomo, matemático y geógrafo griego que nació en Nicea, que desarrolló tablas que relacionaban los ángulos centrales con las cuerdas delimitadas por su ángulo central correspondiente. De acuerdo con esta tabla, se podían relacionar los lados y ángulos en cualquier triángulo plano.</p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776874172660-abule3uwd","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Iniciamos con las funciones trigonométricas, el cual son razones que existen entre las longitudes de los lados de un triángulo rectángulo, donde existen sus ángulos <strong>seno, coseno y tangente, </strong>que veremos a lo largo de esta presentación.</p>\n<p style=\"text-align: center;\"><img src=\"{{context_path}}/content/resources/20 sin título_20260422193107.png\" width=\"418\" height=\"418\" alt=\"\" /></p>\n<p>Esta rama de las matemáticas estudia la relación entre los ángulos y lados de cualquier triángulo, que desde hace más de 3,000 años los babilonios y egipcios fueron los primeros en usar los ángulos y razones trigonométricas para sus medidas de la agricultura, inclusive en la construcción de pirámides.</p>\n<p>Quien descubrió la trigonometría fue <strong>Hiparco de Nicea. </strong>Astrónomo, matemático y geógrafo griego que nació en Nicea, que desarrolló tablas que relacionaban los ángulos centrales con las cuerdas delimitadas por su ángulo central correspondiente. De acuerdo con esta tabla, se podían relacionar los lados y ángulos en cualquier triángulo plano.</p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-moal84sg-g62j1k2qf</odePageId>
+      <odeBlockId>block-1776874638988-j1rqzovcq</odeBlockId>
+      <blockName>Formulario inicial</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moal84sg-g62j1k2qf</odePageId>
+          <odeBlockId>block-1776874638988-j1rqzovcq</odeBlockId>
+          <odeIdeviceId>idevice-1776874638986-kfmkx3wxz</odeIdeviceId>
+          <odeIdeviceTypeName>form</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-form-container">
+  <div class="game-evaluation-ids js-hidden" data-id="idevice-1776874638986-kfmkx3wxz" data-evaluationb="false" data-evaluationid="06fd2ec5-4832-4934-99be-bf1d1f7258c5"></div>
+            <div id="frmMainContainer-idevice-1776874638986-kfmkx3wxz" class="form-IDevice" data-id="idevice-1776874638986-kfmkx3wxz">
+                <div class="form-Data js-hidden">{}</div>
+                <div class="form-instructions"><p>Para comenzar, se realizará una actividad acerca de cuál es la razón de cada ángulo en un triángulo rectángulo como forma de saber tu conocimiento acerca del tema.</p></div>
+                <div class="FRMP-GameScoreBoard" style="display:flex;">
+                    <div>
+                        <strong><span class="sr-av">Tiempo por pregunta:</span></strong>
+                        <span id="frmPTime-idevice-1776874638986-kfmkx3wxz">05:00</span>
+                    </div>
+                </div>
+                <div class="FRMP-StartGame" id="frmStartGameDiv-idevice-1776874638986-kfmkx3wxz" style="display:flex;">
+                      <button  id="frmStartGame-idevice-1776874638986-kfmkx3wxz" type="button" class="btn btn-primary">Pulsa aquí para empezar</button>
+                </div>
+                <div class="form-body" id="frmBody-idevice-1776874638986-kfmkx3wxz" style="display:none;">
+                    <div class="FRMP-Questions">
+                        <div id="form-questions-idevice-1776874638986-kfmkx3wxz" > </div>
+                        <div id="frmCover-idevice-1776874638986-kfmkx3wxz" class="FRMP-Cover"> </div>
+                    </div>
+                    <div id="resultsContainer-idevice-1776874638986-kfmkx3wxz" class="form-results-container inline">
+                        <div id="form-score-idevice-1776874638986-kfmkx3wxz" class="score-text">Puntuación.</div>
+                        <div id="form-result-test-idevice-1776874638986-kfmkx3wxz" class="score-text phrase-score"></div>
+                    </div>
+                    <div class="form-buttons-container inline">
+                        <input id="form-button-check-idevice-1776874638986-kfmkx3wxz" class="btn btn-primary" type="button" value="Comprobar"
+                            data-id="idevice-1776874638986-kfmkx3wxz" data-pass-rate="" />
+                        <input id="form-button-reset-idevice-1776874638986-kfmkx3wxz" type="button" value="Reiniciar"
+                            data-id="idevice-1776874638986-kfmkx3wxz" class="btn btn-primary"  style="display:none" />
+                        
+
+                    </div>
+                </div>
+                <div class="Games-BottonContainer">
+                    <div class="Games-GetScore">
+                        <input id="frmPSendScore-idevice-1776874638986-kfmkx3wxz" type="button" value="Guardar la puntuación" class="feedbackbutton Games-SendScore" style="display:none"/> <span class="Games-RepeatActivity"></span>
+                    </div>
+                </div>
+                
+            </div>
+            <div class="questionsMedia" style="display:none"><img src="{{context_path}}/content/resources/20 sin título_20260422193835.png" width="384" height="384" alt="" style="display: block; margin-left: auto; margin-right: auto;"><a href="{{context_path}}/content/resources/20 sin título_20260422193835.png" class="js-hidden form-media-img">0</a></div>
+            
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776874638986-kfmkx3wxz","evaluation":false,"evaluationID":"06fd2ec5-4832-4934-99be-bf1d1f7258c5","repeatActivity":true,"isScorm":0,"textButtonScorm":"Guardar la puntuación","weighted":100,"msgs":{"msgScoreScorm":"La puntuación no se puede guardar porque esta página no forma parte  de un paquete SCORM.","msgYouScore":"Tu puntuación es","msgScore":"Puntuación","msgWeight":"Peso","msgYouLastScore":"La última puntuación guardada es","msgOnlySaveScore":"¡Solo puede guardar la puntuación una vez!","msgOnlySave":"Solo puede guardar una vez","msgOnlySaveAuto":"Su puntuación se guardará después de cada pregunta. Solo puede jugar una vez.","msgSaveAuto":"Su puntuación se guardará automáticamente después de cada pregunta.","msgSeveralScore":"Puede guardar la puntuación tantas veces como quiera","msgPlaySeveralTimes":"Puede realizar esta actividad cuantas veces quiera","msgActityComply":"Ya ha realizado esta actividad.","msgUncompletedActivity":"Actividad no completada","msgSuccessfulActivity":"Actividad superada. Puntuación: %s","msgUnsuccessfulActivity":"Actividad no superada. Puntuación: %s","msgTypeGame":"Formulario","msgStartGame":"Pulsa aquí para empezar","msgTime":"Tiempo por pregunta","msgSaveScore":"Guardar la puntuación","msgResult":"Resultado","msgCheck":"Comprobar","msgReset":"Reiniciar","msgShowAnswers":"Mostrar respuestas","msgTestResultPass":"¡Felicidades! Has pasado la prueba","msgTestResultNotPass":"Lo siento. Has fallado la prueba","msgTrueFalseHelp":"Di si la afirmación es verdadera o falsa","msgDropdownHelp":"Elige la respuesta correcta entre las opciones propuestas","msgFillHelp":"Rellena los espacios en blanco con la palabra apropiada","msgSingleSelectionHelp":"Opción múltiple con solo una respuesta correcta","msgMultipleSelectionHelp":"Opción múltiple con varias respuestas correctas","msgPlayStart":"Pulsa aquí para empezar","msgTrue":"Verdadero","msgFalse":"Falso","msgNext":"Siguiente","msgPrevious":"Anterior","msgSuggestion":"Sugerencia"},"id":"idevice-1776874638986-kfmkx3wxz","questionsRandom":true,"percentageQuestions":"100","time":"5","eXeFormInstructions":"<p>Para comenzar, se realizará una actividad acerca de cuál es la razón de cada ángulo en un triángulo rectángulo como forma de saber tu conocimiento acerca del tema.</p>","questionsData":[{"id":"1776874741679-BZSUJ","activityType":"true-false","baseText":"<p>El coseno de un ángulo, ¿es la razón del cateto adyacente entre cateto opuesto?</p>","feedbackRight":"","feedbackWrong":"","suggestion":"","wrongAnswersValue":"","selectionType":"single","answers":[],"answer":"0","capitalization":false,"strict":false,"order":0,"customScore":1,"time":0},{"id":"1776875074644-SD7LP","activityType":"true-false","baseText":"<p>El seno de un ángulo, ¿es la razón del el cateto adyacente entre la hipotenusa?</p>","feedbackRight":"","feedbackWrong":"","suggestion":"","wrongAnswersValue":"","selectionType":"single","answers":[],"answer":"0","capitalization":false,"strict":false,"order":0,"customScore":1,"time":0},{"id":"1776875582845-8TMEQ","activityType":"dropdown","baseText":"<p>El tangente de un ángulo es la razón del <u>cateto opuesto</u> entre el <u>cateto adyacente</u></p>","feedbackRight":"","feedbackWrong":"","suggestion":"Es sólo un cateto","wrongAnswersValue":"","selectionType":"single","answers":[],"answer":"1","capitalization":false,"strict":false,"order":0,"customScore":1,"time":0},{"id":"1776876234125-VAWPX","activityType":"selection","baseText":"<p>Un triángulo rectángulo tiene el lado a con valor de 26.76 cm, b de 100 cm y c de 103.52, ¿Cuáles son los ángulos restantes del triángulo?</p>\n<p><img src=\"{{context_path}}/content/resources/20 sin título_20260422193835.png\" width=\"384\" height=\"384\" alt=\"\" style=\"display: block; margin-left: auto; margin-right: auto;\" /><br /></p>","feedbackRight":"","feedbackWrong":"","suggestion":"Utiliza cualquier función (sea seno, coseno o tangente)","wrongAnswersValue":"","selectionType":"single","answers":[[true,"Ángulo A es 15 grados y ángulo B es 75 grados"],[false,"Ángulo A es 50 grados y ángulo B es 40 grados"],[false,"Ángulo A es 75 grados y ángulo B es 15 grados"]],"answer":"1","capitalization":false,"strict":false,"order":0,"customScore":1,"time":0}],"passRate":5,"addBtnAnswers":false,"eXeIdeviceTextAfter":"","showSlider":false}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moal84so-aeef8kikf</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Seno, coseno y tangente</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Seno, coseno y tangente</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Seno, coseno y tangente</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moal84so-aeef8kikf</odePageId>
+      <odeBlockId>block-1776908725908-8beka0vdk</odeBlockId>
+      <blockName>Cateto opuesto y adyacente de los ángulos A y B</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moal84so-aeef8kikf</odePageId>
+          <odeBlockId>block-1776908725908-8beka0vdk</odeBlockId>
+          <odeIdeviceId>idevice-1776908725902-kev0y33d3</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Para iniciar, hay que comprender que los catetos varían dependiendo de cuál ángulo se esté realizando; no es lo mismo el cateto opuesto del ángulo A que el del ángulo B. Su diferencia es de que el cateto opuesto es el lado que está mostrando el ángulo, mientras que el cateto adyacente es el lado contrario al cateto opuesto. La hipotenusa siempre será la misma, sin ningún cambio en los dos ángulos.</p>
+<p><img src="{{context_path}}/content/resources/20 sin título_20260422195600.png" width="332" height="332" alt="cateto opuesto y adyacente de cada ángulo" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<p><img src="{{context_path}}/content/resources/angulo b.PNG" width="295" height="134" alt="ángulo A" style="float: right;" /> <img src="{{context_path}}/content/resources/angulo a.PNG" width="277" height="130" alt="angulo B" style="float: left;" /></p>
+<p><br /></p>
+<p><br /></p>
+<p><br /></p>
+<p><br /></p>
+<p>Se debe tomar muy en cuenta esto para realizar las actividades.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776908725902-kev0y33d3","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Para iniciar, hay que comprender que los catetos varían dependiendo de cuál ángulo se esté realizando; no es lo mismo el cateto opuesto del ángulo A que el del ángulo B. Su diferencia es de que el cateto opuesto es el lado que está mostrando el ángulo, mientras que el cateto adyacente es el lado contrario al cateto opuesto. La hipotenusa siempre será la misma, sin ningún cambio en los dos ángulos.</p>\n<p><img src=\"{{context_path}}/content/resources/20 sin título_20260422195600.png\" width=\"332\" height=\"332\" alt=\"cateto opuesto y adyacente de cada ángulo\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>\n<p><img src=\"{{context_path}}/content/resources/angulo b.PNG\" width=\"295\" height=\"134\" alt=\"ángulo A\" style=\"float: right;\" /> <img src=\"{{context_path}}/content/resources/angulo a.PNG\" width=\"277\" height=\"130\" alt=\"angulo B\" style=\"float: left;\" /></p>\n<p><br /></p>\n<p><br /></p>\n<p><br /></p>\n<p><br /></p>\n<p>Se debe tomar muy en cuenta esto para realizar las actividades.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-moal84so-aeef8kikf</odePageId>
+      <odeBlockId>block-1776695144367-mx8bzieps</odeBlockId>
+      <blockName>Ángulo de seno, coseno y tangente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moal84so-aeef8kikf</odePageId>
+          <odeBlockId>block-1776695144367-mx8bzieps</odeBlockId>
+          <odeIdeviceId>idevice-1776695144365-4dguvehaa</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Los ángulos básicos son el seno, coseno y tangente, que son las funciones directas, los cuales al sacar un ángulo de un triángulo deben de ser el mismo valor al obtener el valor con la opción distinta de conseguir ese ángulo.</p>
+<p>El seno es la razón del <span style="text-decoration: underline;">cateto opuesto entre la hipotenusa</span>, el cual se utiliza el shift + sin para obtener el ángulo por medio de la calculadora. Esto se puede denominar como:</p>
+<p>sin = cateto opuesto / hipotenusa</p>
+<p>sin-1(cateto opuesto / hipotenusa)</p>
+<p>El coseno es la razón del <span style="text-decoration: underline;">cateto adyacente entre la hipotenusa</span>, que al igual que en seno utilizamos shift + cos para obtener el ángulo por la calculadora. Se representa como:</p>
+<p>cos = cateto adyacente / hipotenusa</p>
+<p>cos-1(cateto adyacente / hipotenusa)</p>
+<p>Por último, el tangente es la razón del <span style="text-decoration: underline;">cateto opuesto entre el cateto adyacente</span>, donde se utiliza shift + tan para obtener el ángulo en la calculadora. Se observa de la siguiente manera:</p>
+<p>tan = cateto opuesto / cateto adyacente</p>
+<p>tan-1(cateto opuesto / cateto adyacente)</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776695144365-4dguvehaa","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Los ángulos básicos son el seno, coseno y tangente, que son las funciones directas, los cuales al sacar un ángulo de un triángulo deben de ser el mismo valor al obtener el valor con la opción distinta de conseguir ese ángulo.</p>\n<p>El seno es la razón del <span style=\"text-decoration: underline;\">cateto opuesto entre la hipotenusa</span>, el cual se utiliza el shift + sin para obtener el ángulo por medio de la calculadora. Esto se puede denominar como:</p>\n<p>sin = cateto opuesto / hipotenusa</p>\n<p>sin-1(cateto opuesto / hipotenusa)</p>\n<p>El coseno es la razón del <span style=\"text-decoration: underline;\">cateto adyacente entre la hipotenusa</span>, que al igual que en seno utilizamos shift + cos para obtener el ángulo por la calculadora. Se representa como:</p>\n<p>cos = cateto adyacente / hipotenusa</p>\n<p>cos-1(cateto adyacente / hipotenusa)</p>\n<p>Por último, el tangente es la razón del <span style=\"text-decoration: underline;\">cateto opuesto entre el cateto adyacente</span>, donde se utiliza shift + tan para obtener el ángulo en la calculadora. Se observa de la siguiente manera:</p>\n<p>tan = cateto opuesto / cateto adyacente</p>\n<p>tan-1(cateto opuesto / cateto adyacente)</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-moal84so-aeef8kikf</odePageId>
+      <odeBlockId>block-1776911030532-4dargykzv</odeBlockId>
+      <blockName>Ejemplo 1</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moal84so-aeef8kikf</odePageId>
+          <odeBlockId>block-1776911030532-4dargykzv</odeBlockId>
+          <odeIdeviceId>idevice-1776911030522-817m1zfvj</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Poniendo en práctica lo visto anteriormente, será observando un ejercicio explicado paso a paso.</p>
+<p>Tenemos un triángulo con dos lados: lado c vale 4 y lado b vale 3, pero no tenemos lado a.</p>
+<p><img src="{{context_path}}/content/resources/20 sin título_20260422204206.png" width="444" height="444" alt="ejemplo de actividad" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<p>Lo primero que podemos hacer es despejar el lado c mediante el Teorema de Pitágoras.</p>
+<p>a = raíz de (4)2 - (3)2</p>
+<p>a = raíz de 16 - 9</p>
+<p>a = raíz de 7</p>
+<p>a = 2.64</p>
+<p>Obteniendo el lado a, podemos utilizar cualquier función para obtener los ángulos de A y B, donde podemos observar que en el ángulo A su cateto opuesto es 2.64 y su cateto adyacente es 3, mientras que en el lado B su cateto opuesto es 3 y su cateto adyacente es 2.64, con estos datos podemos resolver sus ángulos:</p>
+<p>A = sin-1(2.64 / 4)</p>
+<p>A = 41.29, aproximado a 41 grados</p>
+<p>B = sin-1(3 / 4)</p>
+<p>B = 48.59, aproximado a 49 grados</p>
+<p>La suma de los ángulos debe de dar 180 grados por ser un triángulo, ya que siempre la suma de los ángulos de un triángulo debe de dar 180 grados.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776911030522-817m1zfvj","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Poniendo en práctica lo visto anteriormente, será observando un ejercicio explicado paso a paso.</p>\n<p>Tenemos un triángulo con dos lados: lado c vale 4 y lado b vale 3, pero no tenemos lado a.</p>\n<p><img src=\"{{context_path}}/content/resources/20 sin título_20260422204206.png\" width=\"444\" height=\"444\" alt=\"ejemplo de actividad\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>\n<p>Lo primero que podemos hacer es despejar el lado c mediante el Teorema de Pitágoras.</p>\n<p>a = raíz de (4)2 - (3)2</p>\n<p>a = raíz de 16 - 9</p>\n<p>a = raíz de 7</p>\n<p>a = 2.64</p>\n<p>Obteniendo el lado a, podemos utilizar cualquier función para obtener los ángulos de A y B, donde podemos observar que en el ángulo A su cateto opuesto es 2.64 y su cateto adyacente es 3, mientras que en el lado B su cateto opuesto es 3 y su cateto adyacente es 2.64, con estos datos podemos resolver sus ángulos:</p>\n<p>A = sin-1(2.64 / 4)</p>\n<p>A = 41.29, aproximado a 41 grados</p>\n<p>B = sin-1(3 / 4)</p>\n<p>B = 48.59, aproximado a 49 grados</p>\n<p>La suma de los ángulos debe de dar 180 grados por ser un triángulo, ya que siempre la suma de los ángulos de un triángulo debe de dar 180 grados.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-moal84so-aeef8kikf</odePageId>
+      <odeBlockId>block-1776912304614-2ipf41l8c</odeBlockId>
+      <blockName>Ejemplo 2</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>3</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moal84so-aeef8kikf</odePageId>
+          <odeBlockId>block-1776912304614-2ipf41l8c</odeBlockId>
+          <odeIdeviceId>idevice-1776912304602-0em4y8hxn</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Ahora tenemos un triángulo con los siguientes datos:</p>
+<p>El lado b vale 60 y el ángulo B vale 50 grados, identifica los ángulos y lados restantes.</p>
+<p><img src="{{context_path}}/content/resources/20 sin título_20260422204726.png" width="445" height="445" alt="ejemplo dos" style="display: block; margin-left: auto; margin-right: auto;" /> Podemos identificar que solo tenemos un lado y un ángulo, siendo lado b y ángulo B, en el cual se puede obtener el valor de c mediante la función de seno.</p>
+<p>Si la función es sinB(b / c), el lado b está multiplicando, entonces pasa dividiendo el ángulo para sustituir c, queda como:</p>
+<p>c = 100 / sin75</p>
+<p>c = 103.52</p>
+<p>Ahora que tenemos el lado c, podemos sacar el lado a mediante el Teorema de Pitágoras.</p>
+<p>a = raíz de (103.52)2 - (100)2</p>
+<p>a = raíz de 10,716.39 - 10,000</p>
+<p>a = raíz de 716.39</p>
+<p>a = 26.76</p>
+<p>Teniendo el lado a, nos faltaría obtener el ángulo de A.</p>
+<p>A = sin-1(26.76 / 103.52)</p>
+<p>A = 14.98, aproximado a 15 grados</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776912304602-0em4y8hxn","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Ahora tenemos un triángulo con los siguientes datos:</p>\n<p>El lado b vale 60 y el ángulo B vale 50 grados, identifica los ángulos y lados restantes.</p>\n<p><img src=\"{{context_path}}/content/resources/20 sin título_20260422204726.png\" width=\"445\" height=\"445\" alt=\"ejemplo dos\" style=\"display: block; margin-left: auto; margin-right: auto;\" /> Podemos identificar que solo tenemos un lado y un ángulo, siendo lado b y ángulo B, en el cual se puede obtener el valor de c mediante la función de seno.</p>\n<p>Si la función es sinB(b / c), el lado b está multiplicando, entonces pasa dividiendo el ángulo para sustituir c, queda como:</p>\n<p>c = 100 / sin75</p>\n<p>c = 103.52</p>\n<p>Ahora que tenemos el lado c, podemos sacar el lado a mediante el Teorema de Pitágoras.</p>\n<p>a = raíz de (103.52)2 - (100)2</p>\n<p>a = raíz de 10,716.39 - 10,000</p>\n<p>a = raíz de 716.39</p>\n<p>a = 26.76</p>\n<p>Teniendo el lado a, nos faltaría obtener el ángulo de A.</p>\n<p>A = sin-1(26.76 / 103.52)</p>\n<p>A = 14.98, aproximado a 15 grados</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-moal84so-aeef8kikf</odePageId>
+      <odeBlockId>block-1776913301782-6mer1f1kl</odeBlockId>
+      <blockName>Vídeo explicativo</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>4</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moal84so-aeef8kikf</odePageId>
+          <odeBlockId>block-1776913301782-6mer1f1kl</odeBlockId>
+          <odeIdeviceId>idevice-1776913301772-qmhyujqez</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Si requieres conocer más acerca del tema o verificar ciertos datos, aquí les dejo un vídeo explicativo de cómo obtener los ángulos y lados mediante las funciones trigonométricas.</p>
+<p><video width="560" height="315" controls="controls">
+<source src="https://www.youtube.com/results?search_query=matesimplificadas+funciones+trigonometricas" /></video></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776913301772-qmhyujqez","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Si requieres conocer más acerca del tema o verificar ciertos datos, aquí les dejo un vídeo explicativo de cómo obtener los ángulos y lados mediante las funciones trigonométricas.</p>\n<p><video width=\"560\" height=\"315\" controls=\"controls\">\n<source src=\"https://www.youtube.com/results?search_query=matesimplificadas+funciones+trigonometricas\" /></video></p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moal84sq-c98zouhd6</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Ejercicios prácticos</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Ejercicios prácticos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Ejercicios prácticos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moal84sq-c98zouhd6</odePageId>
+      <odeBlockId>block-1776876999475-zg7xc9e5o</odeBlockId>
+      <blockName>Retroalimentación</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moal84sq-c98zouhd6</odePageId>
+          <odeBlockId>block-1776876999475-zg7xc9e5o</odeBlockId>
+          <odeIdeviceId>idevice-1776876999473-8fm866f9a</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Teniendo recabada la información mencionada anteriormente, realizaremos una actividad de retroalimentanción en el que pondrás a prueba tus conocimientos adquiridos en el transcurso de la presentación.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776876999473-8fm866f9a","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Teniendo recabada la información mencionada anteriormente, realizaremos una actividad de retroalimentanción en el que pondrás a prueba tus conocimientos adquiridos en el transcurso de la presentación.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-moal84sq-c98zouhd6</odePageId>
+      <odeBlockId>block-1776877128082-xictbzb1h</odeBlockId>
+      <blockName>Formulario</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moal84sq-c98zouhd6</odePageId>
+          <odeBlockId>block-1776877128082-xictbzb1h</odeBlockId>
+          <odeIdeviceId>idevice-1776877128081-f8l54qm41</odeIdeviceId>
+          <odeIdeviceTypeName>form</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-form-container">
+  <div class="game-evaluation-ids js-hidden" data-id="idevice-1776877128081-f8l54qm41" data-evaluationb="false" data-evaluationid="06fd2ec5-4832-4934-99be-bf1d1f7258c5"></div>
+            <div id="frmMainContainer-idevice-1776877128081-f8l54qm41" class="form-IDevice" data-id="idevice-1776877128081-f8l54qm41">
+                <div class="form-Data js-hidden">{}</div>
+                <div class="form-instructions"><p>Realiza las siguientes actividades acorde a lo que se solicita en el ejercicio.</p></div>
+                <div class="FRMP-GameScoreBoard" style="display:none;">
+                    <div>
+                        <strong><span class="sr-av">Tiempo por pregunta:</span></strong>
+                        <span id="frmPTime-idevice-1776877128081-f8l54qm41">00:00</span>
+                    </div>
+                </div>
+                <div class="FRMP-StartGame" id="frmStartGameDiv-idevice-1776877128081-f8l54qm41" style="display:none;">
+                      <button  id="frmStartGame-idevice-1776877128081-f8l54qm41" type="button" class="btn btn-primary">Pulsa aquí para empezar</button>
+                </div>
+                <div class="form-body" id="frmBody-idevice-1776877128081-f8l54qm41" style="display:block;">
+                    <div class="FRMP-Questions">
+                        <div id="form-questions-idevice-1776877128081-f8l54qm41" > </div>
+                        <div id="frmCover-idevice-1776877128081-f8l54qm41" class="FRMP-Cover"> </div>
+                    </div>
+                    <div id="resultsContainer-idevice-1776877128081-f8l54qm41" class="form-results-container inline">
+                        <div id="form-score-idevice-1776877128081-f8l54qm41" class="score-text">Puntuación.</div>
+                        <div id="form-result-test-idevice-1776877128081-f8l54qm41" class="score-text phrase-score"></div>
+                    </div>
+                    <div class="form-buttons-container inline">
+                        <input id="form-button-check-idevice-1776877128081-f8l54qm41" class="btn btn-primary" type="button" value="Comprobar"
+                            data-id="idevice-1776877128081-f8l54qm41" data-pass-rate="" />
+                        <input id="form-button-reset-idevice-1776877128081-f8l54qm41" type="button" value="Reiniciar"
+                            data-id="idevice-1776877128081-f8l54qm41" class="btn btn-primary"  style="display:none" />
+                        <input id="form-button-show-answers-idevice-1776877128081-f8l54qm41" class="btn btn-primary" type="button" value="Mostrar respuestas"
+                            data-id="idevice-1776877128081-f8l54qm41" style="display: " />
+
+                    </div>
+                </div>
+                <div class="Games-BottonContainer">
+                    <div class="Games-GetScore">
+                        <input id="frmPSendScore-idevice-1776877128081-f8l54qm41" type="button" value="Guardar la puntuación" class="feedbackbutton Games-SendScore" style="display:none"/> <span class="Games-RepeatActivity"></span>
+                    </div>
+                </div>
+                
+            </div>
+            <div class="questionsMedia" style="display:none"><img src="{{context_path}}/content/resources/20 sin título_20260422212120.png" width="396" height="396" alt="práctica 1" style="display: block; margin-left: auto; margin-right: auto;"><img src="{{context_path}}/content/resources/mceclip0.png" width="394" height="394" style="display: block; margin-left: auto; margin-right: auto;"><img src="{{context_path}}/content/resources/mceclip1.png" width="408" height="408" style="display: block; margin-left: auto; margin-right: auto;"><a href="{{context_path}}/content/resources/20 sin título_20260422212120.png" class="js-hidden form-media-img">0</a><a href="{{context_path}}/content/resources/mceclip0.png" class="js-hidden form-media-img">1</a><a href="{{context_path}}/content/resources/mceclip1.png" class="js-hidden form-media-img">2</a></div>
+            
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776877128081-f8l54qm41","evaluation":false,"evaluationID":"06fd2ec5-4832-4934-99be-bf1d1f7258c5","repeatActivity":true,"isScorm":0,"textButtonScorm":"Guardar la puntuación","weighted":100,"msgs":{"msgScoreScorm":"La puntuación no se puede guardar porque esta página no forma parte  de un paquete SCORM.","msgYouScore":"Tu puntuación es","msgScore":"Puntuación","msgWeight":"Peso","msgYouLastScore":"La última puntuación guardada es","msgOnlySaveScore":"¡Solo puede guardar la puntuación una vez!","msgOnlySave":"Solo puede guardar una vez","msgOnlySaveAuto":"Su puntuación se guardará después de cada pregunta. Solo puede jugar una vez.","msgSaveAuto":"Su puntuación se guardará automáticamente después de cada pregunta.","msgSeveralScore":"Puede guardar la puntuación tantas veces como quiera","msgPlaySeveralTimes":"Puede realizar esta actividad cuantas veces quiera","msgActityComply":"Ya ha realizado esta actividad.","msgUncompletedActivity":"Actividad no completada","msgSuccessfulActivity":"Actividad superada. Puntuación: %s","msgUnsuccessfulActivity":"Actividad no superada. Puntuación: %s","msgTypeGame":"Formulario","msgStartGame":"Pulsa aquí para empezar","msgTime":"Tiempo por pregunta","msgSaveScore":"Guardar la puntuación","msgResult":"Resultado","msgCheck":"Comprobar","msgReset":"Reiniciar","msgShowAnswers":"Mostrar respuestas","msgTestResultPass":"¡Felicidades! Has pasado la prueba","msgTestResultNotPass":"Lo siento. Has fallado la prueba","msgTrueFalseHelp":"Di si la afirmación es verdadera o falsa","msgDropdownHelp":"Elige la respuesta correcta entre las opciones propuestas","msgFillHelp":"Rellena los espacios en blanco con la palabra apropiada","msgSingleSelectionHelp":"Opción múltiple con solo una respuesta correcta","msgMultipleSelectionHelp":"Opción múltiple con varias respuestas correctas","msgPlayStart":"Pulsa aquí para empezar","msgTrue":"Verdadero","msgFalse":"Falso","msgNext":"Siguiente","msgPrevious":"Anterior","msgSuggestion":"Sugerencia"},"id":"idevice-1776877128081-f8l54qm41","questionsRandom":false,"percentageQuestions":"100","time":"0","eXeFormInstructions":"<p>Realiza las siguientes actividades acorde a lo que se solicita en el ejercicio.</p>","questionsData":[{"id":"1776914618969-7VKHT","activityType":"selection","baseText":"<p>Determina los lados y ángulos faltantes del siguiente triángulo:</p>\n<p><img src=\"{{context_path}}/content/resources/20 sin título_20260422212120.png\" width=\"396\" height=\"396\" alt=\"práctica 1\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>","feedbackRight":"","feedbackWrong":"","suggestion":"","wrongAnswersValue":"","selectionType":"single","answers":[[true,"Lado b vale 71.5 y lado c vale 93.34\nÁngulo A vale 40 grados"],[false,"Lado b vale 53.5 y lado c vale 34.34\nÁngulo A vale 50 grados"],[false,"Lado b vale 36.5 y lado c vale 10.45\nÁngulo A vale 70 grados"]],"answer":"1","capitalization":false,"strict":false,"order":0,"customScore":1,"time":0},{"id":"1776914850449-UXHQO","activityType":"selection","baseText":"<p>Un triángulo rectángulo tiene los siguientes datos:</p>\n<p>Lado a vale 20, lado c vale 35 y ángulo B vale 55 grados</p>\n<p>¿Cuál es el valor del lado b y ángulo A?</p>\n<p><img src=\"{{context_path}}/content/resources/mceclip0.png\" width=\"394\" height=\"394\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>","feedbackRight":"","feedbackWrong":"","suggestion":"","wrongAnswersValue":"","selectionType":"single","answers":[[false,"Lado b vale 71.5 \nÁngulo A vale 60 grados"],[true,"Lado b vale 28.67\nÁngulo A vale 35 grados"],[false,"Lado b vale 33.8\nÁngulo A vale 15 grados"]],"answer":"1","capitalization":false,"strict":false,"order":0,"customScore":1,"time":0},{"id":"1776915186206-40VFB","activityType":"selection","baseText":"<p>Obtén los datos faltantes del siguiente triángulo rectángulo:</p>\n<p><img src=\"{{context_path}}/content/resources/mceclip1.png\" width=\"408\" height=\"408\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>","feedbackRight":"","feedbackWrong":"","suggestion":"","wrongAnswersValue":"","selectionType":"single","answers":[[true,"Lado a vale 66.98 y lado b vale 52.33\nÁngulo B vale 38 grados"],[false,"Lado a vale 63.33 y lado b vale 10.33\nÁngulo B vale 38 grados"],[false,"Lado a vale 20.5 y lado b vale 80.48\nÁngulo B vale 10 grados"]],"answer":"1","capitalization":false,"strict":false,"order":0,"customScore":1,"time":0}],"passRate":5,"addBtnAnswers":true,"eXeIdeviceTextAfter":"","showSlider":false}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1776915237733-elmmm00v8</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Bibliografía</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Bibliografía</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1776915237733-elmmm00v8</odePageId>
+      <odeBlockId>block-1776915239217-l3ob9g336</odeBlockId>
+      <blockName>Webgrafía</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1776915237733-elmmm00v8</odePageId>
+          <odeBlockId>block-1776915239217-l3ob9g336</odeBlockId>
+          <odeIdeviceId>idevice-1776915239216-ypam3ntzc</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Para realizar esta presentación se utilizó el libro llamado <strong>Matemáticas Simplificadas, </strong>rescatando los ejercicios de ejemplo y práctica, incluyendo los conceptos explicados e historia de las funciones trigonométricas.</p>
+<p><a href="https://profesorminero.wordpress.com/wp-content/uploads/2013/03/matesimp2.pdf">https://profesorminero.wordpress.com/wp-content/uploads/2013/03/matesimp2.pdf</a> </p>
+<p>El canal llamado <strong>MateSimplificadas CONAMAT </strong>con su explicación breve de las funciones trigonométricas.</p>
+<p>https://www.youtube.com/@matesimplificadasconamat9788</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776915239216-ypam3ntzc","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Para realizar esta presentación se utilizó el libro llamado <strong>Matemáticas Simplificadas, </strong>rescatando los ejercicios de ejemplo y práctica, incluyendo los conceptos explicados e historia de las funciones trigonométricas.</p>\n<p><a href=\"https://profesorminero.wordpress.com/wp-content/uploads/2013/03/matesimp2.pdf\">https://profesorminero.wordpress.com/wp-content/uploads/2013/03/matesimp2.pdf</a> </p>\n<p>El canal llamado <strong>MateSimplificadas CONAMAT </strong>con su explicación breve de las funciones trigonométricas.</p>\n<p>https://www.youtube.com/@matesimplificadasconamat9788</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
